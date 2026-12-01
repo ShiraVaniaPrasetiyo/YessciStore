@@ -1,0 +1,12 @@
+{
+    "java.project.sourcePaths": [
+        "src/main/java",
+        "src/main/resources"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/postgresql*.jar",
+        "lib/jbcrypt*.jar",
+        "D:/Matkul Java/javafx-sdk-27/lib/*.jar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "folders": [
+        { "path": "." }
+    ],
+    "settings": {
+        "java.project.sourcePaths": ["src"],
+        "java.project.outputPath": "bin",
+        "java.project.referencedLibraries": [
+            "lib/**/*.jar",
+            "D:/Matkul Java/javafx-sdk-27/lib/*.jar"
+        ]
+    },
+    "launch": {
+        "version": "0.2.0",
+        "configurations": [
+            {
+                "type": "java",
+                "name": "App",
+                "request": "launch",
+                "mainClass": "App",
+                "vmArgs": "--module-path \"D:/Matkul Java/javafx-sdk-27/lib\" --add-modules javafx.controls,javafx.fxml,javafx.web --enable-native-access=javafx.graphics --enable-native-access=javafx.web"
+            }
+        ]
+    }
+}

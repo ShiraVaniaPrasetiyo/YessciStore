@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Invoice</title>
+<style>
+    body { font-family: "Courier New", monospace; font-size: 13px; margin: 18px; color: #222; }
+    .tengah { text-align: center; }
+    .kanan { text-align: right; }
+    hr { border: none; border-top: 1px dashed #555; }
+    table { width: 100%; border-collapse: collapse; }
+    td { vertical-align: top; padding: 2px 0; }
+    .total td { font-weight: bold; }
+</style>
+</head>
+<body>
+    <div class="tengah">
+        <b>POP UP STORE YESSCI GANDARIA CITY</b><br>
+        JAKARTA SELATAN<br>
+        PT. Eazy Living Pratama<br>
+        Satrio Tower, 21st Floor<br>
+        Jl. Prof. Dr. Satrio Kav. C4, Jakarta
+    </div>
+    <hr>
+    <table>
+        <tr><td>Receipt No</td><td>: {{invoiceNumber}}</td></tr>
+        <tr><td>Tanggal</td><td>: {{date}}</td></tr>
+        <tr><td>Cashier</td><td>: {{sellerName}}</td></tr>
+        <tr><td>Member</td><td>: {{customerName}}</td></tr>
+    </table>
+    <hr>
+    <table>
+        <tr><td><b>No</b></td><td><b>Item</b></td><td class="kanan"><b>Amount</b></td></tr>
+        {{itemRows}}
+    </table>
+    <hr>
+    <table>
+        <tr><td>Total Qty</td><td class="kanan">{{qty}}</td></tr>
+        <tr><td>SubTotal</td><td class="kanan">{{subtotal}}</td></tr>
+        <tr><td>Discount</td><td class="kanan">{{diskon}}</td></tr>
+        <tr class="total"><td>Total</td><td class="kanan">{{totalAmount}}</td></tr>
+        <tr><td>Payment ({{metode}})</td><td class="kanan">{{bayar}}</td></tr>
+        <tr><td>Change</td><td class="kanan">{{kembalian}}</td></tr>
+    </table>
+    <hr>
+    <div class="tengah">
+        <b>THANK YOU</b><br>
+        <b>KEBIJAKAN PENUKARAN</b><br>
+        Hanya berlaku untuk barang dengan harga regular<br>
+        Berlaku 7 hari dari tanggal pembelian
+    </div>
+</body>
+</html>
